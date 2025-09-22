@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charte du pôle action sociale du CCAS</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(to bottom, #e8f1fb, #ffffff);
+      color: #1e2a38;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      padding: 20px;
+      background: #f9fbfd;
+    }
+    .logo {
+      background: #1e64c8;
+      color: #fff;
+      font-weight: bold;
+      border-radius: 8px;
+      padding: 15px 20px;
+      font-size: 20px;
+      margin-right: 15px;
+    }
+    .title-section h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .title-section p {
+      margin: 2px 0 0;
+      font-size: 14px;
+      color: #555;
+    }
+    .toolbar {
+      display: flex;
+      gap: 10px;
+      margin: 20px;
+      justify-content: flex-end;
+    }
+    .toolbar button {
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .toolbar button:hover {
+      background: #1e64c8;
+      color: #fff;
+    }
+    main {
+      background: #fff;
+      margin: 20px;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    main h2 {
+      font-size: 18px;
+      margin-top: 20px;
+      color: #1e2a38;
+    }
+    main p {
+      margin: 8px 0;
+      line-height: 1.5;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">CCAS</div>
+    <div class="title-section">
+      <h1>Charte du pôle action sociale du CCAS</h1>
+      <p>Démarche Service Public + — Respect, transparence et amélioration continue</p>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <button onclick="changeFontSize(-1)">A-</button>
+    <button onclick="changeFontSize(1)">A+</button>
+    <button onclick="toggleContrast()">Contraste</button>
+    <button onclick="window.print()">Imprimer</button>
+  </div>
+
+  <main id="content">
+    <p>Dans le cadre de la démarche Service Public + (SP+), le pôle action sociale du Centre Communal d’Action Sociale s’engage à offrir un service de qualité basé sur le respect, la transparence et l’amélioration continue. Cette charte traduit nos valeurs et précise nos engagements envers chaque usager.</p>
+
+    <h2>Accueil et respect</h2>
+    <p>Nous accueillons chaque personne avec respect et bienveillance, en garantissant la confidentialité et en préservant la dignité de tous.</p>
+
+    <h2>Accès à l’information</h2>
+    <p>Parce que l’accès à l’information est un droit, nous fournissons des renseignements clairs, fiables et accessibles, adaptés aux besoins de chacun.</p>
+
+    <h2>Orientation et démarches</h2>
+    <p>Nous proposons une orientation personnalisée et nous simplifions les démarches administratives, en limitant les justificatifs demandés et en développant des outils numériques inclusifs, tout en maintenant un accompagnement humain.</p>
+
+    <h2>Délais et suivi</h2>
+    <p>Nos équipes répondent dans des délais raisonnables et préviennent en cas de retard. Chaque personne bénéficie d’un suivi adapté grâce à des entretiens individualisés et un accompagnement attentif.</p>
+
+    <h2>Participation des usagers</h2>
+    <p>Nous plaçons l’usager au cœur du service en recueillant ses avis et suggestions pour améliorer en permanence notre accompagnement.</p>
+
+    <h2>Formation des professionnels</h2>
+    <p>Nos équipes se forment régulièrement pour renforcer leurs compétences techniques et relationnelles et garantir un accompagnement de qualité.</p>
+
+    <h2>Transparence et amélioration continue</h2>
+    <p>Nous évaluons régulièrement la qualité de nos services et mettons en place les actions nécessaires pour progresser.</p>
+
+    <p>A travers cette charte, le pôle action sociale du CCAS affirme sa volonté d’offrir un service public moderne, humain et de qualité, fidèle aux engagements de la démarche SP+ et au service de tous.</p>
+  </main>
+
+  <script>
+    function changeFontSize(direction) {
+      const content = document.getElementById('content');
+      const style = window.getComputedStyle(content, null).getPropertyValue('font-size');
+      const currentSize = parseFloat(style);
+      content.style.fontSize = (currentSize + direction) + 'px';
+    }
+
+    function toggleContrast() {
+      document.body.classList.toggle('high-contrast');
+      if (document.body.classList.contains('high-contrast')) {
+        document.body.style.background = '#000';
+        document.body.style.color = '#fff';
+      } else {
+        document.body.style.background = 'linear-gradient(to bottom, #e8f1fb, #ffffff)';
+        document.body.style.color = '#1e2a38';
+      }
+    }
+  </script>
+</body>
+</html>
+
